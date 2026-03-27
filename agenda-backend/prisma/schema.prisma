@@ -15,4 +15,8 @@ datasource db {
 model Task {
   id   Int    @id @default(autoincrement())
   text String
+  date DateTime?
+  notify Boolean @default(false)
+  notes String?
+  createdAt DateTime @default(now())
 }

@@ -24,11 +24,14 @@ app.get("/tasks", async (req, res) => {
 // POST tarefa
 app.post("/tasks", async (req, res) => {
 
-  const { task } = req.body
+  const { text, date, notify, notes } = req.body
 
   const newTask = await prisma.task.create({
     data: {
-      text: task
+      text,
+      date: date ? new Date(date) : null, //conversao p Date
+      notify,
+      notes
     }
   })
 
