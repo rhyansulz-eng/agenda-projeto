@@ -1,4 +1,5 @@
-[README.md](https://github.com/user-attachments/files/26613940/README.md)
+
+[README.md](https://github.com/user-attachments/files/26614363/README.1.md)
 # Agenda
 
 Aplicação de agenda de compromissos desenvolvida com Vue.js + Quasar no frontend, Node.js no backend e PostgreSQL como banco de dados.
@@ -63,6 +64,7 @@ docker-compose up -d
 ```bash
 cd agenda-backend
 npm install
+npx prisma migrate dev
 npm run dev
 ```
 
